@@ -1,7 +1,7 @@
 ## Hi there 👋  
 I'm a Software Engineer, focused on building scalable, high-performance digital products that solve real-world problems. I ship open-source tools and custom products that go from idea to production, backed by clean architecture and thoughtful engineering decisions.
 
-My experience spans eCommerce, SaaS, real estate, logistics, education, including production platforms that support real business operations.
+My experience spans building products in eCommerce, SaaS, real estate, logistics, education, including production platforms that support real business operations.
 
 🧠 Core Technologies:
 
