@@ -4,10 +4,15 @@ I'm a Software Engineer, focused on building scalable, high-performance digital 
 My experience spans eCommerce, SaaS, real estate, logistics, education, including production platforms that support real business operations. I also work with WordPress, WooCommerce, payment integrations, third-party services, SEO, performance optimisation and cloud deployment.
 
 🧠 Core Technologies:
+
 • Programming Languages:- TypeScript, JavaScript, Python
+
 • Libraries & Frameworks:- React, Next.js, React Native, Tailwind CSS, TanStack Query, Zustand, Jotai
+
 • Backend:- Firebase, Node.js, Express.js, PostgreSQL, Prisma
+
 • CMS:- WordPress
+
 • Tools:- Git, GitHub, Vercel, Figma, Adobe Photoshop, Illustrator
 
 ## 🌐 Socials:
